@@ -33,6 +33,13 @@ education:
     details: Faculty of Management, Computer Science and Finance.
 
 certificates:
+  - name: Claude Certified Architect — Professional
+    issuer: Anthropic
+    emoji: "📜"
+    logo: assets/logos/claude.svg
+    year: 2026
+    url: https://www.credly.com/badges/f04707c6-a0c6-43f6-bc64-d6bafdb062da/public_url
+
   - name: Databricks Certified Data Engineer Professional
     issuer: Databricks
     emoji: "📜"
