@@ -1,5 +1,5 @@
 # ── Portfolio / engagements ──────────────────────────────────────
-# `domain` must match an id from domains.yaml.
+# `domain` is an id from domains.yaml, or a list of ids.
 # `tech` entries must match skill ids from tech.yaml.
 # Ordered most-recent first.
 
@@ -7,8 +7,8 @@ projects:
   - title: Agentic AI Platform for Oil & Gas Data Engineering
     client: Norwegian Oil & Gas Company
     location: Remote · Norway
-    domain: ai-systems
-    team_size: "3"
+    domain: [ai-systems, oil-gas]
+    team_size: 6+
     period: 2026 — present
     responsibilities:
       - Design and develop a multi-agent LLM system (Microsoft Agent Framework, Azure AI Foundry) answering cited questions across a multi-repo data platform and live Databricks/Fabric/SQL estates
@@ -30,7 +30,7 @@ projects:
     responsibilities:
       - Design and build the pricing backend quoting uploaded STL/OBJ meshes — mesh geometry analysis, per-technology print-time models calibrated by least squares against measured prints, and a full cost model (materials, geometry-derived labor, power, machine-hours, margin, VAT) with live NBP FX conversion
       - Architect the async pipeline on Azure Functions (Blob SAS direct upload → Storage Queue → worker, Entra ID JWT auth), later re-architected as a containerized synchronous FastAPI service with the Azure deployment kept as warm standby
-      - Operate a self-hosted homelab platform — Docker Compose services behind Traefik (Cloudflare DNS-01 TLS), PostgreSQL 17, WireGuard, Prometheus/Grafana/Loki monitoring, and restic backups to Azure with a dead-man switch
+      - Operate a self-hosted platform — Docker Compose services behind Traefik (Cloudflare DNS-01 TLS), PostgreSQL 17, WireGuard, Prometheus/Grafana/Loki monitoring, and restic backups to Azure with a dead-man switch
       - Build CI/CD with GitHub Actions — OIDC-federated Azure auth with no stored secrets, self-hosted runner, per-SHA immutable images, approval-gated production deploys
     deliverables:
       - Public pricing estimator on the company storefront — Odoo 18 addon calling the backend server-side and converting estimates into sales quotations
@@ -42,7 +42,7 @@ projects:
   - title: Config-Driven Data Ingestion Platform
     client: Norwegian Oil & Gas Company
     location: Remote · Norway
-    domain: data-platform
+    domain: [data-platform, oil-gas]
     team_size: 5-10
     period: 2023 — present
     responsibilities:

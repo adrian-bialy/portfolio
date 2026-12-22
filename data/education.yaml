@@ -1,7 +1,6 @@
 # ── Education & certificates ─────────────────────────────────────
-# `logo` is optional: a path (e.g. assets/logos/university.svg) or full URL.
-# If omitted, the emoji is shown instead. Certificate logos reuse the
-# real vendor marks vendored in assets/logos/, same as data/tech.yaml.
+# Certificates show `logo`: a path (e.g. assets/logos/databricks.svg) or
+# full URL. An optional `url` links the card to the credential.
 
 education:
   - degree: Cloud DevOps Engineer Expert (Postgraduate)

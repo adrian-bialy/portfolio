@@ -10,12 +10,16 @@ domains:
   - id: backend-platform
     name: Backend & Platform Engineering
     emoji: "🧩"
-    blurb: FastAPI services, async job pipelines, and self-hosted platform operations — from cloud functions to homelab infrastructure.
+    blurb: FastAPI services, async job pipelines, cloud functions, and self-hosted platform operations.
 
   - id: data-platform
     name: Data Platform Engineering
     emoji: "⚙️"
     blurb: Config-driven multi-source ingestion, Databricks/PySpark pipelines, and cloud warehouse migrations.
+
+  - id: oil-gas
+    name: Oil & Gas
+    blurb: Config-driven data ingestion and agentic AI for a Norwegian oil & gas company's data platforms.
 
   - id: banking
     name: Banking & Finance
