@@ -1,32 +1,29 @@
 # ── Tech stack ───────────────────────────────────────────────────
-# Categories render as filter pills; each skill is a chip.
+# Each skill is a button that filters the projects.
 # `id` is referenced from projects.yaml (tech: [...]) — keep ids stable.
-# `icon` is a real vendor logo (local assets/logos/... path, or URL);
-# `emoji` is shown as a fallback if the icon is missing/fails to load,
-# and as a decorative accent. Logos are self-hosted SVGs under
-# assets/logos/ (sourced from Simple Icons / vendor marks). SQL, DAX,
-# VBA, SSIS, Vertica, MS SQL Server, Microsoft Agent Framework,
-# Azure AI Foundry, Azure AI Search and Microsoft Fabric have no
-# freely-licensed vendor logo, so they keep their emoji.
+# `icon` is a real vendor logo (local assets/logos/... path, or URL).
+# Skills with no freely-licensed vendor logo use `glyph` instead, the
+# name of an AirLab icon defined in js/app.js. Logos are self-hosted SVGs
+# under assets/logos/ (sourced from Simple Icons / vendor marks).
 
 categories:
   - name: Languages
     emoji: "💬"
     skills:
-      - { id: sql, name: SQL / T-SQL, emoji: "🧮" }
+      - { id: sql, name: SQL / T-SQL, glyph: code }
       - { id: python, name: Python, emoji: "🐍", icon: "assets/logos/python.svg" }
-      - { id: dax, name: DAX, emoji: "📐" }
+      - { id: dax, name: DAX, glyph: chart }
       - { id: bash, name: Bash, emoji: "🐚", icon: "assets/logos/gnubash.svg" }
-      - { id: vba, name: VBA, emoji: "📎" }
+      - { id: vba, name: VBA, glyph: code }
 
   - name: AI & Agentic Systems
     emoji: "🤖"
     skills:
-      - { id: agent-framework, name: Microsoft Agent Framework, emoji: "🕸️" }
-      - { id: azure-ai, name: Azure AI Foundry / OpenAI, emoji: "🧠" }
+      - { id: agent-framework, name: Microsoft Agent Framework, glyph: users }
+      - { id: azure-ai, name: Azure AI Foundry / OpenAI, glyph: cpu }
       - { id: codex, name: OpenAI Codex SDK, emoji: "⌨️", icon: "assets/logos/openai.svg" }
       - { id: mcp, name: Model Context Protocol, emoji: "🔌", icon: "assets/logos/mcp.svg" }
-      - { id: aisearch, name: Azure AI Search (RAG), emoji: "🔎" }
+      - { id: aisearch, name: Azure AI Search (RAG), glyph: search }
 
   - name: Data Engineering & ETL
     emoji: "🔄"
@@ -35,8 +32,8 @@ categories:
       - { id: spark, name: PySpark, emoji: "⚡", icon: "assets/logos/apachespark.svg" }
       - { id: dbt, name: dbt, emoji: "🔶", icon: "assets/logos/dbt.svg" }
       - { id: airflow, name: Apache Airflow, emoji: "🌬️", icon: "assets/logos/apacheairflow.svg" }
-      - { id: fabric, name: Microsoft Fabric, emoji: "🧵" }
-      - { id: ssis, name: SSIS, emoji: "🔀" }
+      - { id: fabric, name: Microsoft Fabric, glyph: layers }
+      - { id: ssis, name: SSIS, glyph: filter }
       - { id: informatica, name: Informatica, emoji: "ℹ️", icon: "assets/logos/informatica.svg" }
 
   - name: BI & Analytics
@@ -50,12 +47,12 @@ categories:
   - name: Databases & Warehouses
     emoji: "🗄️"
     skills:
-      - { id: mssql, name: MS SQL Server, emoji: "🗄️" }
+      - { id: mssql, name: MS SQL Server, glyph: layers }
       - { id: postgres, name: PostgreSQL, emoji: "🐘", icon: "assets/logos/postgresql.svg" }
       - { id: oracle, name: Oracle, emoji: "🔴", icon: "assets/logos/oracle.svg" }
       - { id: teradata, name: Teradata, emoji: "🟠", icon: "assets/logos/teradata.svg" }
       - { id: redshift, name: Amazon Redshift, emoji: "🔺", icon: "assets/logos/redshift.svg" }
-      - { id: vertica, name: Vertica, emoji: "🟦" }
+      - { id: vertica, name: Vertica, glyph: layers }
       - { id: saphana, name: SAP HANA, emoji: "🧠", icon: "assets/logos/sap.svg" }
       - { id: impala, name: Apache Impala, emoji: "🦌", icon: "assets/logos/impala.svg" }
 

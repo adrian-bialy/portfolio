@@ -1,54 +1,134 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adrian Biały — Senior Big Data DW/BI Engineer</title>
-  <meta name="description" content="Interactive CV and portfolio of Adrian Biały — Senior Big Data DW/BI Engineer specializing in Databricks/PySpark data platforms, ETL, and Power BI analytics." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <title>Adrian Biały — Senior Big Data Engineer, Software and AI Engineer</title>
+  <meta name="description" content="Interactive CV and portfolio of Adrian Biały — Senior Big Data, Software and AI Engineer building multi-agent AI systems, Databricks/PySpark data platforms, FastAPI backends, and Power BI analytics." />
+  <link rel="stylesheet" href="css/airlab/_ds_bundle.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
 </head>
-<body>
-  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+<body class="pf">
+  <div id="root" class="al-root" data-al-theme="light">
+    <header class="al-navbar al-navbar--dark al-navbar--sticky" data-al-theme="dark">
+      <div class="al-navbar__inner">
+        <a id="brand" class="al-navbar__brand" href="#top"></a>
+        <nav class="al-navbar__nav" aria-label="Main">
+          <ul class="al-navbar__links">
+            <li class="al-navbar__item"><a class="al-navbar__link" href="#tech">Tech Stack</a></li>
+            <li class="al-navbar__item"><a class="al-navbar__link" href="#domains">Domains</a></li>
+            <li class="al-navbar__item"><a class="al-navbar__link" href="#portfolio">Portfolio</a></li>
+            <li class="al-navbar__item"><a class="al-navbar__link" href="#education">Education</a></li>
+            <li class="al-navbar__item"><a class="al-navbar__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="al-navbar__actions">
+          <div class="al-switch al-switch--md al-switch--label-end">
+            <input id="theme" class="al-switch__input" type="checkbox" role="switch" />
+            <label class="al-switch__label" for="theme">
+              <span class="al-switch__track" aria-hidden="true"><span class="al-switch__thumb"></span></span>
+              <span class="al-switch__text"><span class="al-text al-text--label">Dark theme</span></span>
+            </label>
+          </div>
+        </div>
+        <button id="menu-toggle" class="al-button al-button--ghost al-button--neutral al-button--md al-icon-button al-navbar__menu" type="button" aria-label="Open menu" title="Open menu" aria-controls="menu" aria-expanded="false"></button>
+      </div>
+    </header>
+    <nav id="menu" class="al-root" data-al-theme="dark" aria-label="Menu" hidden>
+      <div class="pf-menu">
+        <div class="al-switch al-switch--md al-switch--label-end">
+          <input id="menu-theme" class="al-switch__input" type="checkbox" role="switch" />
+          <label class="al-switch__label" for="menu-theme">
+            <span class="al-switch__track" aria-hidden="true"><span class="al-switch__thumb"></span></span>
+            <span class="al-switch__text">Dark theme</span>
+          </label>
+        </div>
+      </div>
+    </nav>
 
-  <main class="container">
-    <header id="hero" class="hero section"><!-- rendered by app.js --></header>
-
-    <section id="tech" class="section">
-      <h2 class="section-title"><span class="section-emoji">🧰</span> Tech Stack</h2>
-      <p class="section-hint">Click a category to filter skills, click a skill to filter projects.</p>
-      <div id="tech-filters" class="pill-row"></div>
-      <div id="tech-grid" class="tech-grid"></div>
-    </section>
-
-    <section id="domains" class="section">
-      <h2 class="section-title"><span class="section-emoji">🧭</span> Domain Experience</h2>
-      <p class="section-hint">Click a domain to filter projects.</p>
-      <div id="domain-grid" class="domain-grid"></div>
-    </section>
-
-    <section id="education" class="section">
-      <h2 class="section-title"><span class="section-emoji">🎓</span> Education &amp; Certificates</h2>
-      <div class="edu-layout">
-        <div id="education-list" class="edu-col"></div>
-        <div id="certificates-list" class="edu-col"></div>
+    <section id="top" class="al-section al-section--md al-section--emphasis" data-al-theme="dark">
+      <div class="al-container al-container--xl al-container--gutter">
+        <div id="hero" class="pf-hero"></div>
+        <div id="slide" class="pf-slide"><div id="timeline" class="pf-timeline"></div></div>
+        <div class="pf-legend">
+          <ul class="al-legend al-legend--horizontal al-legend--square al-legend--sm">
+            <li class="al-legend__item"><span class="al-legend__swatch" style="background: var(--al-chart-1)" aria-hidden="true"></span><span class="al-legend__label">Ongoing</span></li>
+            <li class="al-legend__item"><span class="al-legend__swatch al-legend__swatch--outlined" style="background: var(--al-chart-2)" aria-hidden="true"></span><span class="al-legend__label">Completed</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section id="portfolio" class="section">
-      <h2 class="section-title"><span class="section-emoji">📁</span> Portfolio</h2>
-      <div id="active-filters" class="active-filters hidden"></div>
-      <div id="project-list" class="project-list"></div>
-      <p id="no-results" class="no-results hidden">No projects match the current filters.</p>
+    <section id="tech" class="al-section al-section--lg">
+      <div class="al-container al-container--xl al-container--gutter">
+        <div class="pf-head">
+          <h2 class="al-heading al-heading--h2 al-heading--semibold">Tech Stack</h2>
+          <p class="al-text al-text--body al-text--muted">Pick a skill to see which years and projects it belongs to.</p>
+        </div>
+        <div class="pf-narrow">
+          <div class="al-field al-field--default">
+            <label class="al-field__label" for="category">Category</label>
+            <div class="al-field__control">
+              <div id="category-field" class="al-select al-select--md">
+                <select id="category" class="al-control al-control--md al-select__control"><option>All categories</option></select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="tech-list"></div>
+      </div>
     </section>
 
-    <footer class="footer">
-      <span id="footer-text"></span>
+    <section id="domains" class="al-section al-section--lg pf-band">
+      <div class="al-container al-container--xl al-container--gutter">
+        <div class="pf-head">
+          <h2 class="al-heading al-heading--h2 al-heading--semibold">Domain Experience</h2>
+          <p class="al-text al-text--body al-text--muted">Pick a domain to filter the projects below.</p>
+        </div>
+        <div id="domain-list" class="pf-tiles"></div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="al-section al-section--lg">
+      <div class="al-container al-container--xl al-container--gutter">
+        <div class="pf-head">
+          <h2 class="al-heading al-heading--h2 al-heading--semibold">Portfolio</h2>
+          <button id="toggle-all" class="al-button al-button--ghost al-button--brand al-button--md" type="button"></button>
+        </div>
+        <div id="filters" hidden></div>
+        <div id="no-results" class="al-empty-state al-empty-state--md" hidden></div>
+        <div id="project-list"></div>
+      </div>
+    </section>
+
+    <section id="education" class="al-section al-section--lg pf-band">
+      <div class="al-container al-container--xl al-container--gutter">
+        <div class="pf-head"><h2 class="al-heading al-heading--h2 al-heading--semibold">Education &amp; Certificates</h2></div>
+        <div id="education-list" class="pf-edu"></div>
+        <div id="certificates-list" class="pf-certs"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="al-root al-cta al-cta--emphasis al-cta--inline al-cta--contained" data-al-theme="dark" data-tone="emphasis">
+      <div class="al-cta__inner">
+        <div class="al-cta__copy">
+          <h2 class="al-heading al-heading--h2 al-heading--semibold al-heading--balance al-cta__title">Get in touch</h2>
+          <p id="contact-email" class="al-text al-text--body-lg al-text--muted al-cta__description"></p>
+        </div>
+        <div id="contact-actions" class="al-cta__actions"></div>
+      </div>
+    </section>
+
+    <footer id="footer" class="al-footer al-footer--compact">
+      <div class="al-footer__inner">
+        <div class="al-footer__bottom">
+          <div id="footer-text" class="al-footer__copy"></div>
+          <ul class="al-footer__legal"><li class="al-footer__item"><a id="source" class="al-footer__link al-footer__link--legal">Source on GitHub</a></li></ul>
+        </div>
+      </div>
     </footer>
-  </main>
+  </div>
 
   <script src="js/app.js"></script>
 </body>
